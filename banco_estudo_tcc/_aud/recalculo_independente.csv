@@ -1,0 +1,118 @@
+﻿item,texto,recalculado,status
+IPCA12 min (2T2020),2.1,2.132,OK
+IPCA12 max (2T2022),11.9,11.887,OK
+Tab2 IPCA 2016-25,64.8,64.767,OK
+Tab2 IPCA 2016-19,18.4,18.407,OK
+Tab2 IPCA 2021-22,16.4,16.428,OK
+Tab2 IPCA 2023-25,14.4,14.353,OK
+Tab2 INPC 2016-25,63.3,63.303,OK
+Tab2 INPC 2016-19,17.6,17.561,OK
+Tab2 INPC 2021-22,16.7,16.695,OK
+Tab2 INPC 2023-25,12.9,12.887,OK
+Tab2 IGP-M 2016-25,92.2,92.152,OK
+Tab2 IGP-M 2016-19,23.1,23.063,OK
+Tab2 IGP-M 2021-22,24.2,24.222,OK
+Tab2 IGP-M 2023-25,2.1,2.075,OK
+IPCA fim 2016,6.3,6.288,OK
+IPCA fim 2017,3.0,2.947,OK
+IPCA fim 2018,3.8,3.745,OK
+IPCA fim 2019,4.3,4.306,OK
+IPCA fim 2020,4.5,4.517,OK
+IPCA fim 2021,10.1,10.061,OK
+IPCA fim 2022,5.8,5.785,OK
+IPCA fim 2023,4.6,4.621,OK
+IPCA fim 2024,4.8,4.831,OK
+IPCA fim 2025,4.3,4.264,OK
+Tab6 comp_total 2016,23.7,23.663,OK
+Tab6 comp_total 2017,22.6,22.559,OK
+Tab6 comp_total 2018,22.3,22.26,OK
+Tab6 comp_total 2019,23.6,23.637,OK
+Tab6 comp_total 2020,21.5,21.485,OK
+Tab6 comp_total 2021,23.5,23.515,OK
+Tab6 comp_total 2022,26.4,26.397,OK
+Tab6 comp_total 2023,27.2,27.228,OK
+Tab6 comp_total 2024,26.3,26.295,OK
+Tab6 comp_total 2025,27.4,27.378,OK
+Tab6 comp_juros 2016,8.6,8.603,OK
+Tab6 comp_juros 2017,8.2,8.152,OK
+Tab6 comp_juros 2018,7.7,7.738,OK
+Tab6 comp_juros 2019,8.1,8.059,OK
+Tab6 comp_juros 2020,7.1,7.115,OK
+Tab6 comp_juros 2021,7.5,7.454,OK
+Tab6 comp_juros 2022,8.7,8.704,OK
+Tab6 comp_juros 2023,9.5,9.456,OK
+Tab6 comp_juros 2024,9.2,9.152,OK
+Tab6 comp_juros 2025,9.9,9.938,OK
+Tab6 endiv 2016,38.9,38.943,OK
+Tab6 endiv 2017,37.5,37.473,OK
+Tab6 endiv 2018,37.9,37.897,OK
+Tab6 endiv 2019,40.5,40.527,OK
+Tab6 endiv 2020,40.5,40.501,OK
+Tab6 endiv 2021,45.3,45.328,OK
+Tab6 endiv 2022,49.6,49.605,OK
+Tab6 endiv 2023,48.4,48.429,OK
+Tab6 endiv 2024,48.0,47.986,OK
+Tab6 endiv 2025,49.0,49.028,OK
+Tab6 selic 2016,14.1,14.079,OK
+Tab6 selic 2017,10.1,10.079,OK
+Tab6 selic 2018,6.5,6.483,OK
+Tab6 selic 2019,5.9,5.94,OK
+Tab6 selic 2020,2.8,2.789,OK
+Tab6 selic 2021,4.4,4.419,OK
+Tab6 selic 2022,12.4,12.431,OK
+Tab6 selic 2023,13.2,13.2,OK
+Tab6 selic 2024,10.8,10.839,OK
+Tab6 selic 2025,14.3,14.317,OK
+comp min trimestral (3T2020),19.9,19.907,OK
+Cred pf_pib 2016,25.1,25.109,OK
+Cred pf_pib 2017,25.0,24.981,OK
+Cred pf_pib 2018,25.2,25.194,OK
+Cred pf_pib 2019,26.4,26.374,OK
+Cred pf_pib 2020,28.0,27.971,OK
+Cred pf_pib 2022,30.9,30.875,OK
+Cred pf_pib 2025,34.1,34.059,OK
+Cred livres_pib 2019,14.3,14.289,OK
+Cred livres_pib 2025,18.7,18.735,OK
+Cred dirig_pib 2019,12.1,12.087,OK
+Cred dirig_pib 2025,15.3,15.326,OK
+pf real 2025/2019 (%),58.0,57.735,OK
+consignado % da expansao real,13.0,13.341,OK
+consig share 2019,19.0,19.015,OK
+consig share 2025,16.9,16.944,OK
+Corr juros x selic niv,0.86,0.862,OK
+Corr juros x selic d4,0.88,0.876,OK
+Corr juros x selic 21-25,0.92,0.916,OK
+Corr juros x ipca niv,0.01,0.008,OK
+Corr juros x ipca d4,0.02,0.025,OK
+Corr juros x ipca 21-25,-0.66,-0.659,OK
+Corr total x selic niv,0.74,0.743,OK
+Corr total x selic d4,0.81,0.809,OK
+Corr total x desoc niv,-0.91,-0.913,OK
+Corr total x desoc d4,-0.76,-0.764,OK
+Corr selic x desoc niv,-0.71,-0.714,OK
+Corr selic x desoc d4,-0.74,-0.737,OK
+Corr total x icc niv,0.45,0.455,OK
+Corr total x icc d4,0.09,0.095,OK
+Corr endiv x ipca niv,0.34,0.343,OK
+Corr endiv x ipca d4,0.7,0.698,OK
+Corr endiv x ipca 21-25,-0.02,-0.019,OK
+Corr endiv x selic d4,0.65,0.654,OK
+Corr endiv x selic 21-25,0.86,0.859,OK
+Corr total x ipca niv,0.19,0.19,OK
+Corr total x selic 21-25,0.96,0.964,OK
+Reg comp_juros b_selic None,0.118,0.118,OK
+Reg comp_juros t_selic None,12.4,12.377,OK
+Reg comp_juros b_selic None,0.142,0.142,OK
+Reg comp_juros t_selic None,7.3,7.311,OK
+Reg endiv b_ipca12 None,0.801,0.801,OK
+Reg endiv t_ipca12 None,4.2,4.241,OK
+Reg endiv b_ipca12 None,0.419,0.419,OK
+Reg endiv t_ipca12 None,6.1,6.073,OK
+Reg endiv b_ipca12 2016,0.254,0.254,OK
+Reg endiv t_ipca12 2016,1.6,1.579,OK
+Reg endiv b_ipca12 2021,0.373,0.373,OK
+Reg endiv t_ipca12 2021,4.1,4.126,OK
+Reg comp_total b_selic None,0.064,0.064,OK
+Reg comp_total t_selic None,1.1,1.14,OK
+Reg comp_total b_selic None,0.245,0.245,OK
+Reg comp_total t_selic None,3.8,3.798,OK
