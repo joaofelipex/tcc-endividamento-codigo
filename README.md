@@ -14,6 +14,7 @@ O texto do artigo não está aqui.
 | `serie_ocupados_ibge.py`, `tipologia_serie_trimestral.py`, `extrair_renda_secundaria.py` | Constroem, a partir dos microdados trimestrais da PNAD Contínua (ocupados, ponderados por V1028), as séries trimestrais de 2016 a 2025 de rendimento e de informalidade e formalidade, e o rendimento do trabalho secundário |
 | `endividamento_analise.py`, `credito_familias.py`, `juros_efetivos.py` | Baixam as séries do Banco Central (SGS) e do IPCA (SIDRA) e calculam correlações (bootstrap de blocos), regressões com erro-padrão Newey-West e a verificação com a taxa média do crédito |
 | `repasse_total.py`, `testes_tese_ocupados.py`, `testes_series.py` | Renda nominal contra inflação; testes com regras de decisão fixadas antes de ver os resultados; testes ADF e KPSS e robustez à pandemia |
+| `medidas_ajuste.py` | R², R² ajustado e número de observações das regressões do Apêndice A e da seção 4.3 |
 | `auditoria_deflator_sm.py` | Auditoria do deflator (IPCA do último mês do trimestre contra a média trimestral) |
 | `verificar_numeros_tcc.py`, `_aud/` | Recalculam, de forma independente, os números citados no artigo |
 | `*.csv` | Séries trimestrais e resultados derivados (agregados; não há dados individuais) |
